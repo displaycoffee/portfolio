@@ -1,5 +1,10 @@
 export const updates = [
 	{
+		id: 19,
+		date: `11.20.26`,
+		description: `Updated my resume and its downloadable PDF.`,
+	},
+	{
 		id: 18,
 		date: `10.05.26`,
 		description: `I've added a new cheat code called "Alexandria", which is a Next.js-based template and very similar to "Burmecia".`,
