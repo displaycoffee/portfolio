@@ -47,7 +47,7 @@
 		}
 		.header-mugs {
 			@include mixins.flex-layout((align-items: center));
-			@include mixins.gap(theme.$spacing-x4);
+			gap: theme.$spacing-x4;
 			line-height: 1;
 		}
 	}

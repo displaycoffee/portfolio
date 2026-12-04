@@ -42,7 +42,7 @@
 		.resume-inventory {
 			.row {
 				.column {
-					@include mixins.flex(1 1 100%);
+					flex: 1 1 100%;
 					p {
 						margin: 0;
 					}
@@ -52,14 +52,14 @@
 		@include mixins.respond(theme.$breakpoint-sm) {
 			.resume-skills .skill-bar {
 				.skill-bar-name {
-					@include mixins.flex(0 1 auto);
+					flex: 0 1 auto;
 					top: 2px;
 					width: 130px;
 					margin: 0 theme.$spacing-x2 0 0;
 					line-height: 1;
 				}
 				.skill-bar-progress {
-					@include mixins.flex;
+					flex: 1 1 0%;
 					max-width: 400px;
 				}
 			}
@@ -68,7 +68,7 @@
 			.resume-inventory {
 				.row {
 					.column {
-						@include mixins.flex;
+						flex: 1 1 0%;
 					}
 				}
 			}

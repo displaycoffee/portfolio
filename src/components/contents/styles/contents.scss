@@ -64,7 +64,7 @@
 		}
 		.contents-tags {
 			.contents-tags-row {
-				@include mixins.gap(theme.$spacing-x1);
+				gap: theme.$spacing-x1;
 				.contents-tags-column {
 					line-height: 0;
 				}

@@ -98,6 +98,6 @@
 	}
 	#contents-styling-text {
 		.list-definition .list-item-definition dt {
-			@include mixins.flex(0 0 190px);
+			flex: 0 0 190px;
 		}
 	}
