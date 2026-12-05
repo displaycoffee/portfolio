@@ -32,7 +32,7 @@
 		}
 	}
 	&:after {
-		@if $rounded == false {
+		@if not $rounded {
 			content : '';
 			display: block;
 			@include mixins.position-fill;

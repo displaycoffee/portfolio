@@ -124,7 +124,7 @@
 			display: block;
 			@include mixins.sizing(100%, 2px);
 			background-color: theme.$color-bg-x3;
-			@include mixins.position($type: absolute, $left: 0, $right: 0);
+			@include mixins.position($left: 0, $right: 0);
 		}
 		&:before, &:after {
 			content: '';

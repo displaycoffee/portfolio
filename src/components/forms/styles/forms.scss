@@ -61,7 +61,7 @@
 	
 	$forms-button-spacing: 0 theme.$spacing-x2; // button spacing
 	$forms-button-height: 36px; // button height
-	$forms-button-border-width: false; // button border width
+	$forms-button-border-width: null; // button border width
 	$forms-button-pixel-size: 4px; // button pixel size
 
 	// Style block
@@ -74,11 +74,9 @@
 	.button {
 		position: relative;
 		max-width: 100%;
-		@include mixins.if-exists((
-			padding: $forms-button-spacing,
-		));
+		padding: $forms-button-spacing;
 		margin: $forms-button-pixel-size 0;
-		@if $forms-button-border-width != false {
+		@if $forms-button-border-width {
 			border: $forms-button-border-width solid transparent;
 		}
 		height: $forms-button-height;
@@ -90,7 +88,7 @@
 		&:before, &:after {
 			content: '';
 			display: block;
-			@include mixins.position($type: absolute, $left: 0, $right: 0);
+			@include mixins.position($left: 0, $right: 0);
 			margin: auto;
 			@include mixins.sizing(calc(100% - calc($forms-button-pixel-size * 2)), $forms-button-pixel-size);
 		}
@@ -101,9 +99,7 @@
 			bottom: -#{$forms-button-pixel-size};
 		}
 		&.button-x-small {
-			@include mixins.if-exists((
-				padding: $forms-button-spacing,
-			));
+			padding: $forms-button-spacing;
 			height: $forms-button-height - 16;
 			line-height: $forms-button-height - 16;
 			font-size: functions.em(12px, rem);
@@ -118,72 +114,50 @@
 		}
 	}
 	.button-primary {
-		@include mixins.if-exists((
-			border-color: $forms-button-color-02,
-			color: $forms-button-color-03,
-		));
+		border-color: $forms-button-color-02;
+		color: $forms-button-color-03;
 		text-shadow: 2px 2px 0 theme.$color-shadow-x1;
 		&, &:before, &:after {
 			background-color: $forms-button-color-01;
 		}
 		&:not(.active):hover {
-			@include mixins.if-exists((
-				border-color: $forms-button-color-05,
-				color: $forms-button-color-06,
-			));
+			border-color: $forms-button-color-05;
+			color: $forms-button-color-06;
 			text-shadow: 2px 2px 0 theme.$color-shadow-x3;
 			&, &:before, &:after {
-				@include mixins.if-exists((
-					background-color: $forms-button-color-04,
-				));
+				background-color: $forms-button-color-04;
 			}
 		}
 	}
 	.button-secondary {
-		@include mixins.if-exists((
-			border-color: $forms-button-color-08,
-			color: $forms-button-color-09,
-		));
+		border-color: $forms-button-color-08;
+		color: $forms-button-color-09;
 		text-shadow: 2px 2px 0 theme.$color-shadow-x3;
 		&, &:before, &:after {
-			@include mixins.if-exists((
-				background-color: $forms-button-color-07,
-			));
+			background-color: $forms-button-color-07;
 		}
 		&:not(.active):hover {
-			@include mixins.if-exists((
-				border-color: $forms-button-color-11,
-				color: $forms-button-color-12,
-			));
+			border-color: $forms-button-color-11;
+			color: $forms-button-color-12;
 			text-shadow: 2px 2px 0 theme.$color-shadow-x1;
 			&, &:before, &:after {
-				@include mixins.if-exists((
-					background-color: $forms-button-color-10,
-				));
+				background-color: $forms-button-color-10;
 			}
 		}
 	}
 	.button-tertiary {
-		@include mixins.if-exists((
-			border-color: $forms-button-color-14,
-			color: $forms-button-color-15,
-		));
+		border-color: $forms-button-color-14;
+		color: $forms-button-color-15;
 		text-shadow: 2px 2px 0 theme.$color-black;		
 		&, &:before, &:after {
-			@include mixins.if-exists((
-				background-color: $forms-button-color-13,
-			));
+			background-color: $forms-button-color-13;
 		}	
 		&:not(.active):hover {
-			@include mixins.if-exists((
-				border-color: $forms-button-color-17,
-				color: $forms-button-color-18,
-			));
+			border-color: $forms-button-color-17;
+			color: $forms-button-color-18;
 			text-shadow: 2px 2px 0 theme.$color-shadow-x3;
 			&, &:before, &:after {
-				@include mixins.if-exists((
-					background-color: $forms-button-color-16,
-				));
+				background-color: $forms-button-color-16;
 			}
 		}
 	}

@@ -30,7 +30,7 @@
 						content: '';
 						display: block;
 						@include mixins.sizing(3px, 22px);
-						@include mixins.position($type: absolute, $top: -2.5px, $bottom: 0, $right: 0);
+						@include mixins.position($top: -2.5px, $bottom: 0, $right: 0);
 						margin: auto 0;
 						animation: cursor .75s step-end infinite;	
 					}	

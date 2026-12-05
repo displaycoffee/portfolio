@@ -165,7 +165,7 @@
 	}
 
 	// Turn off the position morph when slide is disabled
-	@if $gallery-item-slide == false {
+	@if not $gallery-item-slide {
 		:root[data-gallery-transition]::view-transition-group(*) {
 			animation: none;
 		}
