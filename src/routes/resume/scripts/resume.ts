@@ -50,8 +50,8 @@ export const resume = {
 			},
 		],
 		languages: 'CSS Modules, CSS-in-JS (Emotion)',
-		frameworks: 'Tailwind CSS, Express',
-		tools: 'Design tokens, Storybook, Figma, WCAG, semantic HTML, View Transitions API, Vite, Webpack, TanStack Query, TanStack Router, GraphQL, REST APIs, Node.js, Cypress, Lighthouse, ESLint, Vercel, AI-assisted development (Claude Code, Gemini), Performance optimization, Core Web Vitals, A/B testing',
+		frameworks: 'Tailwind CSS, Express, MobX, Framer Motion',
+		tools: 'Design tokens, Storybook, Figma, WCAG, semantic HTML, View Transitions API, CSS animations and transitions, Vite, Webpack, esbuild, TanStack Query, TanStack Router, GraphQL, REST APIs, Node.js, Docker, GitHub Actions, Cypress, Lighthouse, ESLint, Vercel, Cloudflare, AI-assisted development (Claude Code with CLAUDE.md project context and custom skills, Gemini), Performance optimization, code-splitting, Core Web Vitals, state management, error handling, A/B testing, code review and mentoring',
 		cms: 'eCommerce platforms (Shopify, BigCommerce, Magento 2, etc.), WordPress (including headless)',
 	},
 	history: [
@@ -65,9 +65,9 @@ export const resume = {
 				`Built internal scaffolds and component libraries that cut typical project implementation time by about 50% (roughly 5 days down to 2 - 3)`,
 				`Engineered real-time search and merchandising interfaces with Searchspring's SDKs and APIs for major retail clients`,
 				`Defined standards for code quality, WCAG accessibility, and performance as team lead on a 9-person frontend team, and mentored and cross-trained 20+ engineers and Support staff`,
-				`Set up automated Cypress and Lighthouse checks, plus a manual QA checklist built from each customer's requirements`,
+				`Set up Cypress tests that ran in CI (GitHub Actions) on every push and production merge, plus Lighthouse checks and a manual QA checklist, and joined on-call rotations backing up the Support team, especially through Black Friday / Cyber Monday`,
 				`Led technical scoping for high-revenue custom requirements, turning client needs into engineering plans`,
-				`React, TypeScript, Sass, CSS-in-JS, HTML5, GraphQL, REST APIs, Cypress, Lighthouse, Storybook`,
+				`React, TypeScript, MobX, Sass, CSS-in-JS, HTML5, GraphQL, REST APIs, Cypress, Lighthouse, Storybook`,
 			],
 		},
 		{
@@ -122,7 +122,7 @@ export const resume = {
 			date: 'December 2020 to Current',
 			description: [
 				`Built a real-time React and TypeScript dashboard on the Tiltify API, plus OBS overlays the event's streamers used on their own broadcasts, both updating live as donations come in`,
-				`Built the site's Node, Express, and TypeScript API: proxies the Tiltify API with cached OAuth2 tokens, verifies Tiltify webhooks (HMAC-SHA256 signatures), and pushes live donation updates over Server-Sent Events`,
+				`Built the site's Node, Express, and TypeScript API (Docker): proxies the Tiltify API with cached OAuth2 client-credentials tokens, verifies Tiltify webhooks (HMAC-SHA256 signatures, replay protection), and pushes live donation updates over Server-Sent Events`,
 				`Co-organized technical execution, broadcast production, and global schedules for a recurring charity initiative, raising over $59,000 to date for St. Jude Children's Research Hospital`,
 			],
 		},
