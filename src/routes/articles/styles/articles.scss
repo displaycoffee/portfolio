@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// ARTICLES
@@ -98,6 +98,6 @@
 	}
 	#contents-styling-text {
 		.list-definition .list-item-definition dt {
-			@include mixins.flex(0 0 190px);
+			flex: 0 0 190px;
 		}
 	}

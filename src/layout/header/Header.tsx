@@ -6,8 +6,7 @@ import { useEffect, useState } from 'react';
 import { Link } from '@tanstack/react-router';
 
 /* Scripts */
-import { useRespond } from '@displaycoffee/scripts/hooks';
-import { useViewTransition } from '@displaycoffee/scripts/hooks-tanstack';
+import { useRespond, useViewTransition } from '@displaycoffee/burmecia/hooks';
 import { useAppContext } from '@/context/scripts/context-hooks';
 
 /* Components */

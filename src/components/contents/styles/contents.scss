@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// CONTENTS
@@ -47,7 +47,7 @@
 			}
 			.contents-name {
 				margin: 0;
-				@include mixins.position($type: absolute, $left: 0, $right: 0, $bottom: 0, $z: 1);
+				@include mixins.position($left: 0, $right: 0, $bottom: 0, $z: 1);
 				padding: 0 theme.$spacing-x4;
 				background-color: color-mix(in srgb, theme.$color-bg-x2 90%, transparent);
 				height: 45px;
@@ -64,7 +64,7 @@
 		}
 		.contents-tags {
 			.contents-tags-row {
-				@include mixins.gap(theme.$spacing-x1);
+				gap: theme.$spacing-x1;
 				.contents-tags-column {
 					line-height: 0;
 				}
@@ -143,7 +143,7 @@
 	}
 
 	// Turn off the position morph when slide is disabled
-	@if $contents-item-slide == false {
+	@if not $contents-item-slide {
 		:root[data-contents-transition]::view-transition-group(*) {
 			animation: none;
 		}

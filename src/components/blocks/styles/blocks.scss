@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// BLOCKS
@@ -24,7 +24,7 @@
 			width: 90%;
 			width: calc(100% - calc($pixel-size * 2));
 			height: $pixel-size;
-			@include mixins.position($type: absolute, $left: 0, $right: 0);
+			@include mixins.position($left: 0, $right: 0);
 			margin: auto;
 		}
 		&:before {
@@ -112,7 +112,7 @@
 			padding: 0 0 0 $blocks-list-spacing;
 			&:before {
 				display: block;
-				@include mixins.position($type: absolute, $left: 0);
+				@include mixins.position($left: 0);
 			}
 			&:last-child, ul, ol {
 				margin-bottom: 0;
@@ -153,13 +153,13 @@
 				min-width: 1px;
 			}
 			dt {
-				@include mixins.flex(0 0 175px);
+				flex: 0 0 175px;
 				font-family: theme.$font-family-header;
 				font-weight: theme.$font-weight-header;
 				margin: 0 0 calc($blocks-list-spacing / 4) 0;
 			}
 			dd {
-				@include mixins.flex(1 1 100%);
+				flex: 1 1 100%;
 				& > *:last-child {
 					margin-bottom: 0;
 				}
@@ -176,7 +176,7 @@
 					margin: 0;
 				}
 				dd {
-					@include mixins.flex;
+					flex: 1 1 0%;
 				}
 			}
 		}
@@ -199,7 +199,7 @@
 			width: 90%;
 			width: calc(100% - calc($pixel-size * 2));
 			height: $pixel-size;
-			@include mixins.position($type: absolute, $left: 0, $right: 0);
+			@include mixins.position($left: 0, $right: 0);
 			margin: auto;
 			background-color: theme.$color-bg-x3;
 		}
@@ -239,10 +239,10 @@
 			}
 			ul {
 				@include mixins.flex-layout((align-items: center));
-				@include mixins.gap(theme.$spacing-x2 theme.$spacing-x4);				
+				gap: theme.$spacing-x2 theme.$spacing-x4;
 				li {
 					min-width: 1px;
-					@include mixins.flex(0 1 auto);
+					flex: 0 1 auto;
 				}
 			}
 			.pixel-navigation {

@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// HEADER
@@ -30,7 +30,7 @@
 						content: '';
 						display: block;
 						@include mixins.sizing(3px, 22px);
-						@include mixins.position($type: absolute, $top: -2.5px, $bottom: 0, $right: 0);
+						@include mixins.position($top: -2.5px, $bottom: 0, $right: 0);
 						margin: auto 0;
 						animation: cursor .75s step-end infinite;	
 					}	
@@ -47,7 +47,7 @@
 		}
 		.header-mugs {
 			@include mixins.flex-layout((align-items: center));
-			@include mixins.gap(theme.$spacing-x4);
+			gap: theme.$spacing-x4;
 			line-height: 1;
 		}
 	}

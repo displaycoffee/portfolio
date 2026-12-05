@@ -1,5 +1,5 @@
 /* Packages */
-import { utils as utilsShared, utilsBrowser as utilsBrowserShared } from '@displaycoffee/scripts/utils';
+import { utils as utilsShared, utilsBrowser as utilsBrowserShared } from '@displaycoffee/burmecia/utils';
 
 /* Get today's date as a fallback for setting timestamps */
 const today = new Date();
@@ -8,7 +8,7 @@ const month = today.getMonth() + 1;
 const day = today.getDate();
 const fallback = `${year}-${month < 10 ? '0' + month : month}-${day}`;
 
-/* Utils from @displaycoffee/scripts, plus any custom scripts for this project */
+/* Utils from @displaycoffee/burmecia (common), plus any custom scripts for this project */
 export const utils: UtilsType = {
 	...utilsShared,
 	linkExternal: (href: string, label: string) => {

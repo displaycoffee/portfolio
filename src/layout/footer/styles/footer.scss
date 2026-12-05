@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// FOOTER
@@ -16,7 +16,7 @@
 			.footer-navigation {
 				.footer-navigation-links {
 					@include mixins.flex-layout((align-items: center));
-					@include mixins.gap(theme.$spacing-x4);
+					gap: theme.$spacing-x4;
 					.footer-navigation-link {
 						color: theme.$color-body;
 					}
@@ -27,8 +27,8 @@
 	@include mixins.respond(theme.$breakpoint-sm) {
 		.footer {
 			.row {
-				@include mixins.flex-parent(justify-content, flex-end);
-				@include mixins.gap(theme.$spacing-x4);
+				justify-content: flex-end;
+				gap: theme.$spacing-x4;
 				.footer-copyright, .footer-navigation {
 					width: auto;
 				}			
