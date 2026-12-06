@@ -1,3 +1,6 @@
+/* Styles */
+import './styles/articles.scss';
+
 /* Packages */
 import { useId } from 'react';
 

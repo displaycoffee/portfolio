@@ -47,12 +47,18 @@ export const NavigationListItem = (props: NavigationItemComponentProps) => {
 					className={navigationLinkClass}
 					activeProps={{ className: `${navigationLinkClass}-active` }}
 				>
-					<Icon animate={'left'} name={'bullet'} />
+					<span className="navigation-icons">
+						<Icon animate={'left'} name={'bullet'} size={'xs'} />
+						<Icon animate={'left'} name={'angle-right'} />
+					</span>
 					{nav.label}
 				</Link>
 			) : (
 				<LinkExternal href={nav.url}>
-					<Icon animate={'left'} name={'bullet'} />
+					<span className="navigation-icons">
+						<Icon animate={'left'} name={'bullet'} size={'xs'} />
+						<Icon animate={'left'} name={'angle-right'} />
+					</span>
 					{nav.label}
 				</LinkExternal>
 			)}

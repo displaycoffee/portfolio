@@ -31,18 +31,18 @@
 					.navigation-list-item {
 						&:not(:has(.navigation-link-active)) {
 							.navigation-link:hover {
-								.icon {
+								.icon-wrapper-bullet {
+									display: none;
+								}
+								.icon-wrapper-angle-right {
+									display: inline-block;
 									animation-name: bounce-horizontal;
-									&:before {
-										top: 1px;
-										content: '\00003e';
-									}
 								}
 							}
 						}
 						.navigation-link {
 							font-size: functions.em(12px, rem);
-							.icon {
+							.navigation-icons {
 								margin-right: theme.$spacing-x1;
 							}
 						}
@@ -54,19 +54,35 @@
 	.navigation {
 		.navigation-list {
 			.navigation-list-item {
-				&:has(.navigation-link-active) {
-					.navigation-link .icon:before {
-						top: 1px;
-						content: '\00003e';
+				&:has(.navigation-link-active) .navigation-link {
+					.navigation-icons {
+						.icon-wrapper-bullet {
+							display: none;
+						}
+						.icon-wrapper-angle-right {
+							display: inline-block;
+						}
 					}
 				}
 				.navigation-link {
 					position: relative;
 					color: theme.$color-body;
 					text-shadow: 2px 2px 0 theme.$color-shadow-x1;
-					.icon {
+					.navigation-icons {
+						// Same baseline alignment as .icon-wrapper (see icons.scss), with both icons centered inside
+						position: relative;
+						display: inline-block;
+						font-size: theme.$icon-md;
+						@include mixins.sizing(1em, 1em);
+						line-height: 1;
+						vertical-align: -0.1875em;
 						margin-right: theme.$spacing-x2;
-						min-width: 16px;
+						.icon-wrapper {
+							@include mixins.position-fill;
+						}
+						.icon-wrapper-angle-right {
+							display: none; // swapped in for the bullet when active or hovered
+						}
 					}
 				}
 			}
@@ -87,7 +103,7 @@
 						.navigation-list-item {
 							.navigation-link {
 								font-size: functions.em(14px, rem);
-								.icon {
+								.navigation-icons {
 									margin-right: theme.$spacing-x2;
 								}
 							}

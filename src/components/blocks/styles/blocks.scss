@@ -82,7 +82,7 @@
 	// Style block
 
 	.h-icon {
-		.icon {
+		.icon-wrapper {
 			margin-left: theme.$spacing-x2;
 			&:first-child {
 				margin-left: 0;
@@ -252,10 +252,10 @@
 							.pixel-navigation-label {
 								display: inline-block;
 							}
-							.icon {
-								@include mixins.position($type: relative, $top: -0.25px);
-							}
 						}
+					}
+					.pixel-navigation-separator .icon-wrapper {
+						vertical-align: middle; // the small bullet centers on the text instead of sitting on the baseline like a period
 					}
 					.pixel-navigation-previous {
 						.pixel-navigation-link {

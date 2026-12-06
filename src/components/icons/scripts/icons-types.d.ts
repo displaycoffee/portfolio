@@ -2,8 +2,8 @@
 type Icons = {
 	animate?: string;
 	isBold?: boolean;
-	name: string;
-	shadowSize?: string;
+	name: IconNameType;
+	shadowSize?: 'none' | 'x1' | 'x2';
 	size?: string;
 };
 

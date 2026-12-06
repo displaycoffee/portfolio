@@ -9,7 +9,7 @@
 	// Style block
 	
 	.articles-top .articles-top-button {
-		.icon {
+		.icon-wrapper {
 			@include mixins.position($type: relative, $top: -2px);
 		}
 	}
