@@ -103,12 +103,9 @@
 			height: $forms-button-height - 16;
 			line-height: $forms-button-height - 16;
 			font-size: functions.em(12px, rem);
-			.button-label {
-				top: 1px;
-			}
 		}
 		.button-label {
-			@include mixins.position($type: relative, $top: calc($forms-button-pixel-size / 2));
+			@include mixins.position($type: relative, $top: 1px);
 			@include mixins.ellipsis;
 		}
 	}
