@@ -99,7 +99,7 @@ export const Slideout = (props: SlideoutProps) => {
 						variant={'unstyled'}
 						data-autofocus
 					>
-						<Icon isBold={true} name={'close'} size={'xl'} />
+						<Icon isBold={true} name={'close'} />
 					</Button>
 				</header>
 

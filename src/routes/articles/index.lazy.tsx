@@ -1,6 +1,3 @@
-/* Styles */
-import './styles/articles.scss';
-
 /* Packages */
 import { createLazyFileRoute } from '@tanstack/react-router';
 

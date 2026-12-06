@@ -55,6 +55,7 @@
 					&.button-secondary span:before {
 						content: '\00002a';
 						display: inline-block;
+						@include mixins.position($type: relative, $top: 2px);
 						margin-right: theme.$spacing-x1;
 					}
 				}

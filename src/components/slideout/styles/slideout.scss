@@ -19,8 +19,8 @@
 
 	.slideout-button {
 		display: flex;
-		.icon-filter {
-			top: -3px;
+		.icon-wrapper-filter .icon {
+			top: -2px;
 		}
 	}
 	.overlay.slideout {
