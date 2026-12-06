@@ -71,7 +71,7 @@
 					.navigation-icons {
 						display: inline-block;
 						@include mixins.position($type: relative, $top: 3px);
-						@include mixins.sizing(theme.$icon-md, theme.$icon-md);
+						@include mixins.sizing(theme.$icon-md);
 						margin-right: theme.$spacing-x2;
 						.icon-wrapper {
 							@include mixins.position-fill;
