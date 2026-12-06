@@ -72,8 +72,7 @@
 	// Style block
 		
 	.code-inline {
-		padding: theme.$spacing-x05 theme.$spacing-x1;
-		@include mixins.position($type: relative, $top: -2px);
+		padding: theme.$spacing-x1;
 	}
 
 //// BLOCKS - HEADER ICON
@@ -231,7 +230,7 @@
 			background-color: theme.$color-border;
 		}
 		.pixel-block-wrapper {
-			padding: theme.$spacing-x4 theme.$spacing-x4 calc(theme.$spacing-x4 - 8px) theme.$spacing-x4;
+			padding: theme.$spacing-x4 theme.$spacing-x4 calc(theme.$spacing-x4 - 4px) theme.$spacing-x4;
 			z-index: 2;
 			a, button {
 				color: theme.$color-body;
@@ -253,9 +252,6 @@
 								display: inline-block;
 							}
 						}
-					}
-					.pixel-navigation-separator .icon-wrapper {
-						vertical-align: middle; // the small bullet centers on the text instead of sitting on the baseline like a period
 					}
 					.pixel-navigation-previous {
 						.pixel-navigation-link {

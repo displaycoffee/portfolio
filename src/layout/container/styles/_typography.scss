@@ -154,8 +154,8 @@
 		background: theme.$color-bg-x2;
 		margin: 0;
 		padding: theme.$spacing-x4;
-		font-family: 'Courier New', monospace;
-		font-size: functions.em(16px, rem);
+		font-family: theme.$font-family-body;
+		font-size: functions.em(12px, rem);
 		color: theme.$color-body;
 		white-space: pre-wrap;
 		word-break: break-word;

@@ -8,37 +8,34 @@
 
 	// Style block
 
-	// Sized in em from font-size, so vertical-align can use the icon's own size
-	// The pixel SVGs keep Dogica's baseline on row 7 of 8, so -0.125em would put it on the text baseline, like a letter
-	// An extra half font pixel (-0.1875em) centers glyphs like < and > on the lowercase letters, which looks better next to text
-	// Note: vertical-align only applies inline; in flex containers (e.g. buttons) the icon is aligned by align-items
 	.icon-wrapper {
 		display: inline-block;
 		flex: 0 0 auto;
-		font-size: theme.$icon-md;
-		@include mixins.sizing(1em, 1em);
-		line-height: 1;
-		vertical-align: -0.1875em;
+		vertical-align: middle;
+		@include mixins.icon-sizing(theme.$icon-md);
 		.icon {
 			display: block;
+			margin: auto;
 			@include mixins.sizing(100%, 100%);
+			line-height: 1;
 			shape-rendering: crispEdges; // keeps the pixel SVGs sharp
+			@include mixins.position($type: relative, $top: -0.5px);
 		}
 	}
 	.icon-wrapper-xs {
-		font-size: theme.$icon-xs;
+		@include mixins.icon-sizing(theme.$icon-xs);
 	}
 	.icon-wrapper-sm {
-		font-size: theme.$icon-sm;
+		@include mixins.icon-sizing(theme.$icon-sm);
 	}
 	.icon-wrapper-lg {
-		font-size: theme.$icon-lg;
+		@include mixins.icon-sizing(theme.$icon-lg);
 	}
 	.icon-wrapper-xl {
-		font-size: theme.$icon-xl;
+		@include mixins.icon-sizing(theme.$icon-xl);
 	}
 	.icon-wrapper-2xl {
-		font-size: theme.$icon-2xl;
+		@include mixins.icon-sizing(theme.$icon-2xl);
 	}
 	.icon-wrapper-shadow-x1 .icon {
 		filter: drop-shadow(2px 2px 0 theme.$color-shadow-x1);
@@ -48,7 +45,7 @@
 		filter: drop-shadow(-1px -1px 0 theme.$color-shadow-x2) drop-shadow(2px 2px 0 theme.$color-shadow-x1);
 	}
 	.icon-wrapper-filter {
-		width: 1.25em; // filter.svg is 10x8
+		width: calc(theme.$icon-md * 1.25); // filter.svg is 10x8
 		color: theme.$color-bg-x3;
 		&.icon-wrapper-shadow-x1 .icon {
 			filter: drop-shadow(1px 2px 0 theme.$color-shadow-x1);

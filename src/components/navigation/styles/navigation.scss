@@ -69,13 +69,9 @@
 					color: theme.$color-body;
 					text-shadow: 2px 2px 0 theme.$color-shadow-x1;
 					.navigation-icons {
-						// Same baseline alignment as .icon-wrapper (see icons.scss), with both icons centered inside
-						position: relative;
 						display: inline-block;
-						font-size: theme.$icon-md;
-						@include mixins.sizing(1em, 1em);
-						line-height: 1;
-						vertical-align: -0.1875em;
+						@include mixins.position($type: relative, $top: 3px);
+						@include mixins.sizing(theme.$icon-md, theme.$icon-md);
 						margin-right: theme.$spacing-x2;
 						.icon-wrapper {
 							@include mixins.position-fill;

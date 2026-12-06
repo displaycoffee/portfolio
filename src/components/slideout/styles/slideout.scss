@@ -19,8 +19,8 @@
 
 	.slideout-button {
 		display: flex;
-		.icon-wrapper-filter {
-			@include mixins.position($type: relative, $top: -2px);
+		.icon-wrapper-filter .icon {
+			top: -2px;
 		}
 	}
 	.overlay.slideout {
@@ -72,7 +72,6 @@
 				line-height: 1;
 			}
 			.slideout-close {
-				@include mixins.position($type: relative, $top: -2px);
 				margin-left: auto;
 			}
 		}

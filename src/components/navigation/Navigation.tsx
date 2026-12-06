@@ -38,6 +38,17 @@ export const NavigationListItem = (props: NavigationItemComponentProps) => {
 	const { children, disableTransition, nav, navigationLinkClass } = props;
 	const handleTransition = useViewTransition();
 
+	// Navigation link children
+	const navigationChildren = (
+		<>
+			<span className="navigation-icons">
+				<Icon animate={'left'} name={'bullet'} size={'xs'} />
+				<Icon animate={'left'} name={'angle-right'} />
+			</span>
+			{nav.label}
+		</>
+	);
+
 	return (
 		<li className="navigation-list-item">
 			{nav.isRoute ? (
@@ -47,20 +58,10 @@ export const NavigationListItem = (props: NavigationItemComponentProps) => {
 					className={navigationLinkClass}
 					activeProps={{ className: `${navigationLinkClass}-active` }}
 				>
-					<span className="navigation-icons">
-						<Icon animate={'left'} name={'bullet'} size={'xs'} />
-						<Icon animate={'left'} name={'angle-right'} />
-					</span>
-					{nav.label}
+					{navigationChildren}
 				</Link>
 			) : (
-				<LinkExternal href={nav.url}>
-					<span className="navigation-icons">
-						<Icon animate={'left'} name={'bullet'} size={'xs'} />
-						<Icon animate={'left'} name={'angle-right'} />
-					</span>
-					{nav.label}
-				</LinkExternal>
+				<LinkExternal href={nav.url}>{navigationChildren}</LinkExternal>
 			)}
 			{children}
 		</li>
