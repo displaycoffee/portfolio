@@ -109,7 +109,6 @@
 		}
 		.button-label {
 			@include mixins.position($type: relative, $top: calc($forms-button-pixel-size / 2));
-			line-height: 1.5;
 			@include mixins.ellipsis;
 		}
 	}
@@ -164,6 +163,9 @@
 	.button-unstyled {
 		padding: 0;
 		background-color: transparent;
+		.button-label {
+			line-height: 1;
+		}
 	}
 	@include mixins.respond(theme.$breakpoint-md) {
 		.button {

@@ -8,6 +8,11 @@
 
 	// Style block
 	
+	.articles-top .articles-top-button {
+		.icon {
+			@include mixins.position($type: relative, $top: -2px);
+		}
+	}
 	.output-articles {
 		font-size: 16px;
 		.output-content {

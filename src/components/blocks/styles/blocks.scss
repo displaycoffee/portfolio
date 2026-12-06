@@ -253,7 +253,7 @@
 								display: inline-block;
 							}
 							.icon {
-								@include mixins.position($type: relative, $top: 1px);
+								@include mixins.position($type: relative, $top: -0.25px);
 							}
 						}
 					}

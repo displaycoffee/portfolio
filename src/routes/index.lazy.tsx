@@ -20,7 +20,6 @@ function RouteComponent() {
 			<p>
 				Welcome to the portfolio of <strong>Adria Murphy</strong>, frontend developer and expert pixel installer.
 			</p>
-
 			{updates && updates.length !== 0 ? (
 				<>
 					<HeaderIcon>Recent Updates</HeaderIcon>
