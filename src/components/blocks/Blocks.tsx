@@ -167,7 +167,7 @@ export const PixelBlock = (props: PixelBlockProps) => {
 	// Separator for naviation
 	const navigationSeparator = (
 		<li className="pixel-navigation-list-item pixel-navigation-separator">
-			<Icon name={'bullet'} size={'xs'} />
+			<Icon name={'bullet'} />
 		</li>
 	);
 

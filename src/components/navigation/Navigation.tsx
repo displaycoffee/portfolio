@@ -42,7 +42,7 @@ export const NavigationListItem = (props: NavigationItemComponentProps) => {
 	const navigationChildren = (
 		<>
 			<span className="navigation-icons">
-				<Icon animate={'left'} name={'bullet'} size={'xs'} />
+				<Icon animate={'left'} name={'bullet'} />
 				<Icon animate={'left'} name={'angle-right'} />
 			</span>
 			{nav.label}
