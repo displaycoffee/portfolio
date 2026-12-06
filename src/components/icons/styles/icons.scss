@@ -9,18 +9,18 @@
 	// Style block
 
 	.icon {
-		@include mixins.flex-layout((display: inline-flex, flex-flow: column nowrap, justify-content: center, align-items: center));
 		flex: 0 0 auto;
 		font-family: theme.$font-family-body;
 		font-size: theme.$icon-md;
 		line-height: theme.$icon-md;
+		vertical-align: middle;
+		text-align: center;
 		&, &:before {
+			display: inline-block;
 			@include mixins.sizing(auto, auto);
 		}
 		&:before {
-			position: relative;
-			display: block;
-			margin: auto;
+			@include mixins.position($type: relative, $top: 0.11rem);
 			padding: 0;
 			max-width: 100%;
 			max-height: 100%;
@@ -65,22 +65,16 @@
 		&:before {
 			content: '\00003c';
 		}
-		&.icon-lg:before {
-			top: 2px;
-		}
 	}
 	.icon-angle-right {
 		&:before {
 			content: '\00003e';
 		}
-		&.icon-lg:before {
-			top: 2px;
-		}
 	}
 	.icon-angle-up, .icon-angle-down {
 		&:before {
 			content: '\00003e';
-			top: -1px;
+			top: 0;
 		}
 	}
 	.icon-angle-up:before {
@@ -95,12 +89,9 @@
 		&:before {
 			content: '\00002b';
 		}
-		&.icon-lg:before {
-			top: 1px;
-		}
 	}
 	.icon-minus:before {
-		top: -1px;
+		top: 0;
 		content: '\00002d';
 	}
 	.icon-close, .icon-remove {
@@ -110,11 +101,7 @@
 	}
 	.icon-bullet {
 		&:before {
-			top: 2px;
 			content: '\0025aa';
-		}
-		&.icon-lg:before {
-			top: 1px;
 		}
 	}
 	.icon-filter {
