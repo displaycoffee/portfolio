@@ -123,7 +123,7 @@ export const resume = {
 			description: [
 				`Built a real-time React and TypeScript dashboard on the Tiltify API, plus OBS overlays the event's streamers used on their own broadcasts, both updating live as donations come in`,
 				`Built the site's Node, Express, and TypeScript API (Docker): proxies the Tiltify API with cached OAuth2 client-credentials tokens, verifies Tiltify webhooks (HMAC-SHA256 signatures, replay protection), and pushes live donation updates over Server-Sent Events`,
-				`Co-organized technical execution, broadcast production, and global schedules for a recurring charity initiative, raising over $59,000 to date for St. Jude Children's Research Hospital`,
+				`Co-organized technical execution, broadcast production, and global schedules for a recurring charity initiative, raising over $60,000 to date for St. Jude Children's Research Hospital`,
 			],
 		},
 		{
